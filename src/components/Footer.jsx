@@ -38,8 +38,8 @@ function Footer() {
             <h3 className="footer__heading">Products</h3>
             <ul className="footer__links">
               <li>
-                <Link to="/products/wildlife-calendar-2026" className="footer__link">
-                  Wildlife Desk Calendar 2026
+                <Link to="/products/wildlife-calendar-2027" className="footer__link">
+                  Wildlife Desk Calendar 2027
                 </Link>
               </li>
               <li>

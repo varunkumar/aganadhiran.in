@@ -1,6 +1,8 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import calendarCover2027 from '../assets/images/products/calendar-2027-cover.jpg';
 import calendarCover from '../assets/images/products/calendar-2026-cover.png';
+import { calendar2027 } from '../data/calendar2027';
 import { trackProductClick } from '../utils/analytics';
 
 function Products() {
@@ -25,8 +27,64 @@ function Products() {
       <section className="section">
         <div className="container">
           <div className="products-grid">
-            {/* Wildlife Calendar 2026 */}
+            {/* Wildlife Calendar 2027 */}
             <article className="product-card">
+              <Link
+                to="/products/wildlife-calendar-2027"
+                className="product-card__image-container"
+                onClick={() =>
+                  trackProductClick(
+                    'wildlife-calendar-2027',
+                    'Wildlife Desk Calendar 2027',
+                    'products_page_image'
+                  )
+                }
+              >
+                <img
+                  src={calendarCover2027}
+                  alt="Wildlife Desk Calendar 2027 - Indian wildlife photography"
+                  className="product-card__image product-card__image--contain"
+                />
+                <span className="product-card__badge">New 2027</span>
+              </Link>
+              <div className="product-card__content">
+                <p className="product-card__category">Desk Calendar</p>
+                <h2 className="product-card__title">
+                  <Link
+                    to="/products/wildlife-calendar-2027"
+                    onClick={() =>
+                      trackProductClick(
+                        'wildlife-calendar-2027',
+                        'Wildlife Desk Calendar 2027',
+                        'products_page_title'
+                      )
+                    }
+                  >
+                    Wildlife Desk Calendar 2027
+                  </Link>
+                </h2>
+                <p className="product-card__description">{calendar2027.description}</p>
+                <div className="product-card__footer">
+                  <span className="product-card__price">₹590</span>
+                  <Link
+                    to="/products/wildlife-calendar-2027"
+                    className="product-card__link"
+                    onClick={() =>
+                      trackProductClick(
+                        'wildlife-calendar-2027',
+                        'Wildlife Desk Calendar 2027',
+                        'products_page_cta'
+                      )
+                    }
+                  >
+                    View Details →
+                  </Link>
+                </div>
+              </div>
+            </article>
+
+            {/* Wildlife Calendar 2026 */}
+            <article className="product-card product-card--sold-out">
               <Link
                 to="/products/wildlife-calendar-2026"
                 className="product-card__image-container"
@@ -41,9 +99,9 @@ function Products() {
                 <img
                   src={calendarCover}
                   alt="Wildlife Desk Calendar 2026 - Original Indian wildlife photography"
-                  className="product-card__image"
+                  className="product-card__image product-card__image--contain"
                 />
-                <span className="product-card__badge">New 2026</span>
+                <span className="product-card__badge product-card__badge--sold-out">Sold Out</span>
               </Link>
               <div className="product-card__content">
                 <p className="product-card__category">Desk Calendar</p>
@@ -66,7 +124,7 @@ function Products() {
                   month. Spiral bound tabletop design perfect for desks and workspaces.
                 </p>
                 <div className="product-card__footer">
-                  <span className="product-card__price">₹590</span>
+                  <span className="product-card__price">Sold Out</span>
                   <Link
                     to="/products/wildlife-calendar-2026"
                     className="product-card__link"
@@ -78,7 +136,7 @@ function Products() {
                       )
                     }
                   >
-                    View Details →
+                    View Archive →
                   </Link>
                 </div>
               </div>

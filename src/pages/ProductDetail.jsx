@@ -5,7 +5,7 @@ import calendarFront from '../assets/images/products/calendar-2026-front.png';
 import calendarJanuary from '../assets/images/products/calendar-2026-jan.png';
 import calendarJuly from '../assets/images/products/calendar-2026-jul.png';
 import calendarMay from '../assets/images/products/calendar-2026-may.png';
-import { trackOrderClick, trackProductView } from '../utils/analytics';
+import { trackProductView } from '../utils/analytics';
 
 const images = [
   { src: calendarCover, alt: 'Calendar Cover' },
@@ -20,21 +20,8 @@ function ProductDetail() {
 
   // Track product view on page load
   useEffect(() => {
-    document.title = 'Wildlife Desk Calendar 2026 | Aganadhiram Creations';
+    document.title = 'Wildlife Desk Calendar 2026 (Sold Out) | Aganadhiram Creations';
     trackProductView('wildlife-calendar-2026', 'Wildlife Desk Calendar 2026');
-
-    // Load RazorPay embed button script
-    const existingScript = document.getElementById('razorpay-embed-btn-js');
-    if (!existingScript) {
-      const script = document.createElement('script');
-      script.defer = true;
-      script.id = 'razorpay-embed-btn-js';
-      script.src = 'https://cdn.razorpay.com/static/embed_btn/bundle.js';
-      document.body.appendChild(script);
-    } else {
-      const rzp = window['__rzp__'];
-      if (rzp && rzp.init) rzp.init();
-    }
   }, []);
 
   return (
@@ -74,7 +61,7 @@ function ProductDetail() {
 
             {/* Info */}
             <div className="product-detail__info">
-              <p className="product-detail__category">Desk Calendar</p>
+              <p className="product-detail__category">Desk Calendar (Archived)</p>
               <h1 className="product-detail__title">Wildlife Desk Calendar 2026</h1>
               <p className="product-detail__price">₹590</p>
 
@@ -127,31 +114,19 @@ function ProductDetail() {
               </div>
 
               <div className="product-detail__actions">
-                <div className="product-detail__stock">
+                <div className="product-detail__stock product-detail__stock--sold-out">
                   <span className="product-detail__stock-dot"></span>
-                  <span>In Stock - Ready to Ship</span>
+                  <span>Sold Out - This edition has ended</span>
                 </div>
               </div>
 
               <div className="product-detail__buy-section">
                 <p className="product-detail__shipping-info">
-                  <strong>Shipping:</strong> Free shipping. Dispatched within 2-3 business days
+                  The 2026 calendar is no longer available. Check out the new edition.
                 </p>
-
-                <div
-                  className="razorpay-embed-btn"
-                  data-url="https://pages.razorpay.com/pl_Rz0dWKII9NYB2C/view"
-                  data-text="Order Now - ₹590"
-                  data-color="#BA6118"
-                  data-size="large"
-                  onClick={() =>
-                    trackOrderClick('wildlife-calendar-2026', 'Wildlife Desk Calendar 2026', 590)
-                  }
-                ></div>
-
-                <p className="product-detail__payment-note">
-                  Secure payment via RazorPay. UPI, Cards, Net Banking accepted.
-                </p>
+                <Link to="/products/wildlife-calendar-2027" className="btn btn--primary btn--lg">
+                  View Calendar 2027 →
+                </Link>
               </div>
             </div>
           </div>

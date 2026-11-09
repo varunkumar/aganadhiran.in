@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import calendarCover from '../assets/images/products/calendar-2026-cover.png';
+import calendarCover from '../assets/images/products/calendar-2027-cover.jpg';
 import aboutPhoto from '../assets/images/varun.jpeg';
+import { calendar2027 } from '../data/calendar2027';
 import { trackExploreCollectionClick, trackProductClick } from '../utils/analytics';
 
 // Hero images from public folder for lazy loading
@@ -236,57 +237,20 @@ function Home() {
       {/* Featured Product Section */}
       <section className="section section--alt">
         <div className="container">
-          <div className="section__header">
-            <p className="section__tagline">New Arrival</p>
-            <h2 className="section__title">Wildlife Desk Calendar 2026</h2>
-            <p className="section__description">
-              Welcome 2026 with the calm and strength of the wild. Bring the beauty of forests and
-              animals to your everyday workspace.
-            </p>
-          </div>
-
           <div className="featured-product">
             <div className="featured-product__gallery">
-              <span className="featured-product__badge">New for 2026</span>
+              <span className="featured-product__badge">New for 2027</span>
               <img
                 src={calendarCover}
-                alt="Wildlife Desk Calendar 2026 featuring original Indian wildlife photography"
+                alt="Wildlife Desk Calendar 2027 featuring original Indian wildlife photography"
                 className="featured-product__main-image"
               />
             </div>
 
             <div className="featured-product__content">
-              <p className="featured-product__category">Desk Calendar</p>
-              <h3 className="featured-product__title">Wildlife Desk Calendar 2026</h3>
-              <p className="featured-product__description">
-                This Wildlife Desk Calendar 2026 features original Indian wildlife photography,
-                bringing the beauty of forests and animals to your everyday workspace. Each month
-                showcases a carefully captured photograph paired with a clear and practical calendar
-                layout.
-              </p>
-
-              <ul className="featured-product__features">
-                <li className="featured-product__feature">
-                  <span className="featured-product__feature-icon">✓</span>
-                  <span>Original Indian wildlife photography</span>
-                </li>
-                <li className="featured-product__feature">
-                  <span className="featured-product__feature-icon">✓</span>
-                  <span>Spiral bound tabletop design</span>
-                </li>
-                <li className="featured-product__feature">
-                  <span className="featured-product__feature-icon">✓</span>
-                  <span>Premium quality printing on thick paper</span>
-                </li>
-                <li className="featured-product__feature">
-                  <span className="featured-product__feature-icon">✓</span>
-                  <span>Vibrant colours with clear date layout</span>
-                </li>
-                <li className="featured-product__feature">
-                  <span className="featured-product__feature-icon">✓</span>
-                  <span>Designed and produced in India</span>
-                </li>
-              </ul>
+              <p className="featured-product__category">New Arrival</p>
+              <h2 className="featured-product__title">Wildlife Desk Calendar 2027</h2>
+              <p className="featured-product__description">{calendar2027.description}</p>
 
               <p className="featured-product__price">
                 ₹590
@@ -294,12 +258,12 @@ function Home() {
               </p>
 
               <Link
-                to="/products/wildlife-calendar-2026"
+                to="/products/wildlife-calendar-2027"
                 className="btn btn--primary btn--lg"
                 onClick={() =>
                   trackProductClick(
-                    'wildlife-calendar-2026',
-                    'Wildlife Desk Calendar 2026',
+                    'wildlife-calendar-2027',
+                    'Wildlife Desk Calendar 2027',
                     'home_featured'
                   )
                 }
