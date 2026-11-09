@@ -1,10 +1,11 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import calendarCover from '../assets/images/products/calendar-2027-cover.jpg';
-import calendarJunSep from '../assets/images/products/calendar-2027-desk-jun-sep.jpg';
-import calendarNovFeb from '../assets/images/products/calendar-2027-desk-nov-feb.jpg';
-import calendarFeatures from '../assets/images/products/calendar-2027-features.jpg';
-import calendarPhotos from '../assets/images/products/calendar-2027-photos.jpg';
+import imgMain from '../assets/images/products/calendar-2027-1-main.jpg';
+import imgJackal from '../assets/images/products/calendar-2027-2-jackal.jpg';
+import imgJun from '../assets/images/products/calendar-2027-3-jun.jpg';
+import imgApr from '../assets/images/products/calendar-2027-4-apr.jpg';
+import imgSep from '../assets/images/products/calendar-2027-5-sep.jpg';
+import imgLast from '../assets/images/products/calendar-2027-6-last.jpg';
 import { calendar2027 } from '../data/calendar2027';
 import { trackOrderClick, trackProductView } from '../utils/analytics';
 
@@ -15,11 +16,12 @@ const AMAZON_URL = 'https://www.amazon.in/dp/B0HQVKNPFZ';
 const RAZORPAY_URL = 'https://pages.razorpay.com/pl_Ty1moajGEQUvJx/view';
 
 const images = [
-  { src: calendarCover, alt: 'Calendar 2027 cover' },
-  { src: calendarJunSep, alt: 'June and September 2027 pages' },
-  { src: calendarNovFeb, alt: 'November and February 2027 pages' },
-  { src: calendarFeatures, alt: 'December 2027 page with size and features' },
-  { src: calendarPhotos, alt: 'Sample wildlife photographs from the calendar' },
+  { src: imgMain, alt: 'Wildlife Desk Calendar 2027 cover' },
+  { src: imgJackal, alt: 'July 2027 page: Golden Jackal, Pulicat Lake' },
+  { src: imgJun, alt: 'June 2027 page' },
+  { src: imgApr, alt: 'April 2027 page: Spot-billed Pelican, Pulicat Lake' },
+  { src: imgSep, alt: 'September 2027 page' },
+  { src: imgLast, alt: 'December 2027 page with size and features' },
 ];
 
 function ProductDetail2027() {

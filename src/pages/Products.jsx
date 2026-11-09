@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import calendarCover2027 from '../assets/images/products/calendar-2027-cover.jpg';
+import calendarCover2027 from '../assets/images/products/calendar-2027-1-main.jpg';
 import calendarCover from '../assets/images/products/calendar-2026-cover.png';
 import { calendar2027 } from '../data/calendar2027';
 import { trackProductClick } from '../utils/analytics';
