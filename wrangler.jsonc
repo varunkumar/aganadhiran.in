@@ -4,5 +4,6 @@
   "compatibility_date": "2026-12-28",
   "observability": { "enabled": true },
   "assets": { "directory": "dist", "not_found_handling": "single-page-application" },
-  "workers_dev": true
+  "workers_dev": true,
+  "routes": [{ "pattern": "www.aganadhiram.in", "custom_domain": true }]
 }
