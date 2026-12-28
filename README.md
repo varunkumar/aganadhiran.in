@@ -11,7 +11,7 @@ A beautiful, mobile-friendly website for selling wildlife art and photography un
 - **Mobile-First Responsive Design**: Optimized UX for mobile (clean photos) and desktop (full overlays)
 - **React + Vite**: Modern development stack with hot module replacement
 - **React Router**: Client-side routing for smooth navigation
-- Ready for Netlify deployment
+- Ready for Cloudflare Workers
 - Prepared for future RazorPay integration
 
 ## Project Structure
@@ -21,7 +21,7 @@ aganadhiran.in/
 ├── index.html                        # Entry HTML file
 ├── vite.config.js                    # Vite configuration
 ├── eslint.config.js                  # ESLint configuration
-├── netlify.toml                      # Netlify deployment config
+├── wrangler.jsonc                    # Cloudflare deployment config
 ├── package.json                      # Dependencies and scripts
 ├── public/                           # Static assets
 └── src/
@@ -100,15 +100,12 @@ npm run format
 
 ## Deployment
 
-The site is configured for Netlify deployment:
+Cloudflare Workers static assets (`wrangler.jsonc`). Response headers are in `public/_headers`.
 
-1. Connect your repository to Netlify
-2. Build settings are already configured in `netlify.toml`:
-   - Build command: `npm run build`
-   - Publish directory: `dist`
-3. Deploy!
+```bash
+npm run build && npx wrangler deploy
+```
 
-Netlify will automatically build the React app and serve the optimized production bundle.
 
 ## Future Enhancements
 
@@ -128,7 +125,7 @@ Netlify will automatically build the React app and serve the optimized productio
 - **CSS3** - Custom properties, Flexbox, Grid, animations, backdrop-filter
 - **Google Fonts** - Playfair Display & Open Sans
 - **ESLint & Prettier** - Code quality and formatting
-- **Netlify** - Hosting and deployment
+- **Cloudflare Workers** - Hosting and deployment
 
 ## Browser Support
 
